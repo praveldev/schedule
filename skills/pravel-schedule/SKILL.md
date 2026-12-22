@@ -8,8 +8,8 @@ description: "Scheduled jobs for Pravel (Rust), the counterpart of @nestjs/sched
 ## Install
 
 ```toml
-pravel = { git = "https://github.com/praveldev/pravel" }
-pravel-schedule = { git = "https://github.com/praveldev/schedule" }
+pravel = "0.1.0"
+pravel-schedule = "0.1.0"
 ```
 
 Or `pravel add pravel-schedule`. Feature `bundled-tz` puts time zone data in the binary, for images without `/usr/share/zoneinfo`.
