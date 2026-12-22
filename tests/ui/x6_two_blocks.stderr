@@ -1,0 +1,10 @@
+error[E0119]: conflicting implementations of trait `Discoverable` for type `Tasks`
+  --> tests/ui/x6_two_blocks.rs:21:1
+   |
+ 9 | #[injectable]
+   | ------------- first implementation here
+...
+21 | #[injectable]
+   | ^^^^^^^^^^^^^ conflicting implementation for `Tasks`
+   |
+   = note: this error originates in the attribute macro `injectable` (in Nightly builds, run with -Z macro-backtrace for more info)

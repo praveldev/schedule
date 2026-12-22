@@ -1,0 +1,5 @@
+error: cannot find attribute `cron` in this scope
+ --> tests/ui/x12_no_macro.rs:8:7
+  |
+8 |     #[cron("* * * * *")]
+  |       ^^^^

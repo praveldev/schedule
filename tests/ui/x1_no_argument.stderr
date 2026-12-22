@@ -1,0 +1,56 @@
+error[E0061]: this function takes 1 argument but 0 arguments were supplied
+  --> tests/ui/x1_no_argument.rs:10:7
+   |
+ 7 | #[injectable]
+   | ------------- argument #1 is missing
+...
+10 |     #[cron]
+   |       ^^^^
+   |
+note: function defined here
+  --> src/schedule.rs
+   |
+   | pub fn cron(expression: impl Into<String>) -> Schedule<Cron> {
+   |        ^^^^
+help: provide the argument
+   |
+10 |     #[cron(/* expression */)]
+   |           ++++++++++++++++++
+
+error[E0061]: this function takes 1 argument but 0 arguments were supplied
+  --> tests/ui/x1_no_argument.rs:14:7
+   |
+ 7 | #[injectable]
+   | ------------- argument #1 of type `u64` is missing
+...
+14 |     #[interval]
+   |       ^^^^^^^^
+   |
+note: function defined here
+  --> src/schedule.rs
+   |
+   | pub fn interval(milliseconds: u64) -> Schedule<Interval> {
+   |        ^^^^^^^^
+help: provide the argument
+   |
+14 |     #[interval(/* u64 */)]
+   |               +++++++++++
+
+error[E0061]: this function takes 1 argument but 0 arguments were supplied
+  --> tests/ui/x1_no_argument.rs:18:7
+   |
+ 7 | #[injectable]
+   | ------------- argument #1 of type `u64` is missing
+...
+18 |     #[timeout]
+   |       ^^^^^^^
+   |
+note: function defined here
+  --> src/schedule.rs
+   |
+   | pub fn timeout(milliseconds: u64) -> Schedule<Timeout> {
+   |        ^^^^^^^
+help: provide the argument
+   |
+18 |     #[timeout(/* u64 */)]
+   |              +++++++++++

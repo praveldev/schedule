@@ -1,0 +1,13 @@
+error: `#[interval]` runs without a request. Move the method to an injectable class without `scope = REQUEST`
+  --> tests/ui/x6_request_scope.rs:17:5
+   |
+17 |     #[interval(5)]
+   |     ^^^^^^^^^^^^^^
+
+warning: unused import: `pravel_schedule::interval`
+ --> tests/ui/x6_request_scope.rs:4:5
+  |
+4 | use pravel_schedule::interval;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default

@@ -1,0 +1,13 @@
+error: `#[interval]` is not for a class that handles requests. Move the method to an `#[injectable]` class, and list that in `providers`
+  --> tests/ui/x6_controller.rs:10:5
+   |
+10 |     #[interval(5)]
+   |     ^^^^^^^^^^^^^^
+
+warning: unused import: `pravel_schedule::interval`
+ --> tests/ui/x6_controller.rs:4:5
+  |
+4 | use pravel_schedule::interval;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default

@@ -1,0 +1,21 @@
+error[E0593]: closure is expected to take 0 arguments, but it takes 1 argument
+  --> tests/ui/x4_parameter.rs:11:8
+   |
+ 7 | #[injectable]
+   | ------------- in this attribute macro expansion
+...
+11 |     fn run(count: u8) {}
+   |        ^^^
+   |        |
+   |        expected closure that takes 0 arguments
+   |        takes 1 argument
+   |
+   = note: this error originates in the attribute macro `injectable` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: unused variable: `count`
+  --> tests/ui/x4_parameter.rs:11:12
+   |
+11 |     fn run(count: u8) {}
+   |            ^^^^^ help: if this is intentional, prefix it with an underscore: `_count`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default

@@ -1,0 +1,5 @@
+error[E0425]: cannot find function `cron` in this scope
+ --> tests/ui/x3_not_imported.rs:9:7
+  |
+9 |     #[cron("* * * * *")]
+  |       ^^^^ not found in this scope

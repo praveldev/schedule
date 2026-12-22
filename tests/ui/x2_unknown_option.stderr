@@ -1,0 +1,17 @@
+error[E0599]: no method named `time_zone` found for struct `Schedule<pravel_schedule::Interval>` in the current scope
+  --> tests/ui/x2_unknown_option.rs:10:19
+   |
+10 |     #[interval(5, time_zone = "UTC")]
+   |                   ^^^^^^^^^ method not found in `Schedule<pravel_schedule::Interval>`
+   |
+   = note: the method was found for `Schedule<pravel_schedule::Cron>`
+
+error[E0599]: no method named `wait_for_completion` found for struct `Schedule<pravel_schedule::Timeout>` in the current scope
+  --> tests/ui/x2_unknown_option.rs:14:18
+   |
+14 |     #[timeout(5, wait_for_completion = true)]
+   |                  ^^^^^^^^^^^^^^^^^^^ method not found in `Schedule<pravel_schedule::Timeout>`
+   |
+   = note: the method was found for
+           - `Schedule<pravel_schedule::Cron>`
+           - `Schedule<pravel_schedule::Interval>`
